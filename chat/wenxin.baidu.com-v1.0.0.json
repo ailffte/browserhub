@@ -1,0 +1,110 @@
+{
+  "defects": [],
+  "e2eResults": [
+    {
+      "detail": "",
+      "msg": "点击失败: btn.click is not a function",
+      "ok": false,
+      "scenario": "attachment_button",
+      "status": "click_failed",
+      "testedAt": 1784407267165
+    },
+    {
+      "detail": "DIV history-item-content-image",
+      "msg": "粘贴图片触发成功，检测到预览元素",
+      "ok": true,
+      "scenario": "paste_image",
+      "status": "passed",
+      "testedAt": 1784407168707
+    },
+    {
+      "detail": "tag=P text=你输入的“123”含义比较模糊，我暂时无法明确你的具体需求。\n它可能是数字序列、账号密码片段、编号、",
+      "msg": "thinking 元素可见",
+      "ok": true,
+      "scenario": "thinking",
+      "status": "passed",
+      "testedAt": 1784407168844
+    },
+    {
+      "detail": "tag=IMG",
+      "msg": "stop_button 可见（不实际点击避免中断）",
+      "ok": true,
+      "scenario": "stop_button",
+      "status": "passed",
+      "testedAt": 1784407203349
+    },
+    {
+      "detail": "https://wenxin.baidu.com/search/10135862720964631867?enter_type=chat_url#__devtool_scenario_progress=new_chat_button%7C2_found%7Cnew_chat_button%20%E6%89%BE%E5%88%B0 → https://wenxin.baidu.com/search/10135862720964631867?enter_type=chat_url#__devtool_scenario_progress=new_chat_button%7C3_click%7C%E5%B7%B2%E7%82%B9%E5%87%BB%20new_chat_button",
+      "msg": "新对话触发成功，URL 已变化",
+      "ok": true,
+      "scenario": "new_chat_button",
+      "status": "passed",
+      "testedAt": 1784407170299
+    },
+    {
+      "detail": "条件性元素",
+      "msg": "regenerate_button 存在但不可见",
+      "ok": false,
+      "scenario": "regenerate_button",
+      "status": "not_found",
+      "testedAt": 1784407256126
+    }
+  ],
+  "meta": {
+    "aiLabel": "wenxin",
+    "configVersion": 1,
+    "exportDate": "2026-07-18T20:41:47.427885800+00:00",
+    "host": "wenxin.baidu.com",
+    "modelType": "chat",
+    "siteName": "wenxin",
+    "url": "https://wenxin.baidu.com/",
+    "version": "1.0.0"
+  },
+  "requiredPassed": true,
+  "selectors": {
+    "answer": {
+      "selector": "div.marklang",
+      "status": "passed"
+    },
+    "attachment_button": {
+      "selector": "#ci-file-upload-btn > svg",
+      "status": "passed"
+    },
+    "attachment_input": {
+      "selector": null,
+      "status": "deprecated"
+    },
+    "input": {
+      "selector": "#chat-textarea",
+      "status": "passed"
+    },
+    "new_chat_button": {
+      "selector": "div.cos-tooltip-trigger.cos-tooltip-bottom",
+      "status": "passed"
+    },
+    "regenerate_button": {
+      "selector": "i.cos-icon.cos-icon-exchange._icon_1l5qu_12",
+      "status": "passed"
+    },
+    "stop_button": {
+      "selector": "img.ci-submit-pause",
+      "status": "passed"
+    },
+    "submit": {
+      "selector": "#ci-submit-button-ai",
+      "status": "passed"
+    },
+    "thinking": {
+      "selector": "p.marklang-paragraph",
+      "status": "passed"
+    }
+  },
+  "site": {
+    "iconColor": "#2563EB",
+    "label": "wenxin",
+    "modelType": "chat",
+    "name": "wenxin",
+    "tags": "",
+    "url": "https://wenxin.baidu.com/"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "defects": [],
+  "e2eResults": [
+    {
+      "detail": "检测到 input[type=file]",
+      "msg": "附件按钮触发成功，检测到 input[type=file]",
+      "ok": true,
+      "scenario": "attachment_button",
+      "status": "passed",
+      "testedAt": 1784407697074
+    },
+    {
+      "detail": "可能站点不支持粘贴上传或预览区域选择器不匹配",
+      "msg": "粘贴后 2s 未检测到图片预览",
+      "ok": false,
+      "scenario": "paste_image",
+      "status": "no_effect",
+      "testedAt": 1784407742908
+    },
+    {
+      "detail": "tag=DIV text=美文妙句",
+      "msg": "thinking 元素可见",
+      "ok": true,
+      "scenario": "thinking",
+      "status": "passed",
+      "testedAt": 1784407699332
+    },
+    {
+      "detail": "tag=DIV",
+      "msg": "stop_button 可见（不实际点击避免中断）",
+      "ok": true,
+      "scenario": "stop_button",
+      "status": "passed",
+      "testedAt": 1784407756442
+    },
+    {
+      "detail": "https://www.doubao.com/chat#__devtool_scenario_progress=new_chat_button%7C2_found%7Cnew_chat_button%20%E6%89%BE%E5%88%B0 → https://www.doubao.com/chat#__devtool_scenario_progress=new_chat_button%7C3_click%7C%E5%B7%B2%E7%82%B9%E5%87%BB%20new_chat_button",
+      "msg": "新对话触发成功，URL 已变化",
+      "ok": true,
+      "scenario": "new_chat_button",
+      "status": "passed",
+      "testedAt": 1784407700891
+    },
+    {
+      "detail": "tag=BUTTON",
+      "msg": "regenerate_button 可见（不实际点击避免触发新对话）",
+      "ok": true,
+      "scenario": "regenerate_button",
+      "status": "passed",
+      "testedAt": 1784407701108
+    }
+  ],
+  "meta": {
+    "aiLabel": "doubao",
+    "configVersion": 1,
+    "exportDate": "2026-07-18T20:49:29.366761300+00:00",
+    "host": "www.doubao.com",
+    "modelType": "chat",
+    "siteName": "doubao",
+    "url": "https://www.doubao.com/chat/",
+    "version": "1.0.0"
+  },
+  "requiredPassed": true,
+  "selectors": {
+    "answer": {
+      "selector": "div.container-qX9Csx.md-box-root",
+      "status": "passed"
+    },
+    "attachment_button": {
+      "selector": "#root button.flex.shrink-0.items-center:nth-child(2)",
+      "status": "passed"
+    },
+    "attachment_input": {
+      "selector": null,
+      "status": "deprecated"
+    },
+    "input": {
+      "selector": "div.relative.flex.flex-col-reverse:last-child",
+      "status": "passed"
+    },
+    "new_chat_button": {
+      "selector": "div:last-child > button.flex.shrink-0.items-center.justify-center.cursor-pointer:last-child",
+      "status": "passed"
+    },
+    "regenerate_button": {
+      "selector": "[class*=\"cursor-pointer\"][class*=\"bg-transparent\"]:nth-last-child(2)",
+      "status": "passed"
+    },
+    "stop_button": {
+      "selector": "div.size-34.rounded-full.bg-dbx-fill-trans-20",
+      "status": "passed"
+    },
+    "submit": {
+      "selector": "#flow-end-msg-send",
+      "status": "passed"
+    },
+    "thinking": {
+      "selector": "div.flex-row.flex.w-full:last-child",
+      "status": "passed"
+    }
+  },
+  "site": {
+    "iconColor": "#2563EB",
+    "label": "doubao",
+    "modelType": "chat",
+    "name": "doubao",
+    "tags": "",
+    "url": "https://www.doubao.com/chat/"
+  }
+}

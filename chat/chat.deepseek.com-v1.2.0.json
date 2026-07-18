@@ -1,0 +1,110 @@
+{
+  "defects": [],
+  "e2eResults": [
+    {
+      "detail": "检测到 input[type=file]",
+      "msg": "附件按钮触发成功，检测到 input[type=file]",
+      "ok": true,
+      "scenario": "attachment_button",
+      "status": "passed",
+      "testedAt": 1784339548534
+    },
+    {
+      "detail": "IMG _9f130b7",
+      "msg": "粘贴图片触发成功，检测到预览元素",
+      "ok": true,
+      "scenario": "paste_image",
+      "status": "passed",
+      "testedAt": 1784339550664
+    },
+    {
+      "detail": "tag=OL text=用户输入了“23325”。这看起来是在上一个“23”之后的延续。可能是一个数字串，或者是在玩数字接龙",
+      "msg": "thinking 元素可见",
+      "ok": true,
+      "scenario": "thinking",
+      "status": "passed",
+      "testedAt": 1784339550758
+    },
+    {
+      "detail": "tag=DIV",
+      "msg": "stop_button 可见（不实际点击避免中断）",
+      "ok": true,
+      "scenario": "stop_button",
+      "status": "passed",
+      "testedAt": 1784339550998
+    },
+    {
+      "detail": "https://chat.deepseek.com/a/chat/s/d0ff88e6-5e8b-461d-a32e-b4cfd974b0ed#__devtool_scenario_progress=new_chat_button%7C2_found%7Cnew_chat_button%20%E6%89%BE%E5%88%B0 → https://chat.deepseek.com/a/chat/s/d0ff88e6-5e8b-461d-a32e-b4cfd974b0ed#__devtool_scenario_progress=new_chat_button%7C3_click%7C%E5%B7%B2%E7%82%B9%E5%87%BB%20new_chat_button",
+      "msg": "新对话触发成功，URL 已变化",
+      "ok": true,
+      "scenario": "new_chat_button",
+      "status": "passed",
+      "testedAt": 1784339552245
+    },
+    {
+      "detail": "tag=DIV",
+      "msg": "regenerate_button 可见（不实际点击避免触发新对话）",
+      "ok": true,
+      "scenario": "regenerate_button",
+      "status": "passed",
+      "testedAt": 1784339552311
+    }
+  ],
+  "meta": {
+    "aiLabel": "deepseek",
+    "configVersion": 1,
+    "exportDate": "2026-07-18T01:52:54.558756900+00:00",
+    "host": "chat.deepseek.com",
+    "modelType": "chat",
+    "siteName": "deepseek",
+    "url": "https://chat.deepseek.com/",
+    "version": "1.2.0"
+  },
+  "requiredPassed": true,
+  "selectors": {
+    "answer": {
+      "selector": "div.ds-virtual-list.ds-virtual-list--printable.ds-scroll-area",
+      "status": "passed"
+    },
+    "attachment_button": {
+      "selector": "div.ds-button.ds-button--icon[role=\"button\"]",
+      "status": "passed"
+    },
+    "attachment_input": {
+      "selector": null,
+      "status": "deprecated"
+    },
+    "input": {
+      "selector": "textarea[placeholder*=\"DeepSeek\"]",
+      "status": "passed"
+    },
+    "new_chat_button": {
+      "selector": "div[class*=\"ds-button\"][role=\"button\"]:last-child",
+      "status": "passed"
+    },
+    "regenerate_button": {
+      "selector": "[class*=\"ds-button--capsule\"]:last-child",
+      "status": "passed"
+    },
+    "stop_button": {
+      "selector": "div.ds-button.ds-button--primary.ds-button--filled[role=\"button\"]",
+      "status": "passed"
+    },
+    "submit": {
+      "selector": "div.ds-button.ds-button--primary.ds-button--filled[role=\"button\"]",
+      "status": "passed"
+    },
+    "thinking": {
+      "selector": "div.ds-markdown > ol",
+      "status": "passed"
+    }
+  },
+  "site": {
+    "iconColor": "#2563EB",
+    "label": "deepseek",
+    "modelType": "chat",
+    "name": "deepseek",
+    "tags": "",
+    "url": "https://chat.deepseek.com/"
+  }
+}
